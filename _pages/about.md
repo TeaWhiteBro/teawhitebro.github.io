@@ -313,6 +313,7 @@ redirect_from:
 <div class="news-panel">
   <ul class="news-list">
     <li class="news-pinned"><span class="news-pin">📌 Pinned</span> <strong>2027.01</strong>: I will be joining <strong>Riot Games Singapore</strong> as a full-time <strong>Machine Learning Engineer and Researcher</strong>.</li>
+    <li><strong>2026.12</strong>: 🎉 <a href="https://teawhite.cn/WorldMind/"><strong>WorldMind</strong></a> has been accepted by <strong>AAAI 2027</strong>.</li>
     <li><strong>2026.10</strong>: 🚀 <a href="https://jimntu.github.io/gamedirector/"><strong>GameDirector</strong></a>, <a href="https://teawhite.cn/ActionRoPE/"><strong>ActionRoPE</strong></a>, and <a href="https://teawhite.cn/GameCrafter/"><strong>GameCrafter</strong></a> are released.</li>
     <li><strong>2026.08</strong>: 🚀 <a href="https://teawhite.cn/WorldMind/"><strong>WorldMind</strong></a> is released.</li>
     <li><strong>2026.05</strong>: 🎉 I started a new internship as a <strong>World Model Research Intern</strong> at <strong>Tencent</strong>.</li>
@@ -490,7 +491,7 @@ Zijun Lin\*, **Zhiyang Deng**\*, Yuzhe Wu, Bihan Wen, Yeying Jin†
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge badge-arxiv">arXiv 2026</div>
+      <div class="badge badge-accepted">AAAI 2027</div>
       <video src='images/WorldMind_promo.mp4' poster='images/WorldMind_promo_poster.jpg' width="100%" muted loop playsinline preload="none" data-play-in-view aria-label="WorldMind promo video"></video>
     </div>
   </div>
